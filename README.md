@@ -87,12 +87,18 @@ Everything profiled for Farcaster is published on APIs.io rather than in this re
 - [Farcaster Reactions API](https://apis.io/apis/farcaster/farcaster-reactions-api/) — The Reactions API from Farcaster — 4 operation(s) for reactions.
 - [Farcaster Submit API](https://apis.io/apis/farcaster/farcaster-submit-api/) — The Submit API from Farcaster — 3 operation(s) for submit.
 - [Farcaster Verifications API](https://apis.io/apis/farcaster/farcaster-verifications-api/) — The Verifications API from Farcaster — 1 operation(s) for verifications.
-- [Farcaster On Chain API](https://apis.io/apis/farcaster/farcaster-on-chain-api/) — The On Chain API from Farcaster — 4 operation(s) for on chain.
-- [Farcaster User Data API](https://apis.io/apis/farcaster/farcaster-user-data-api/) — The User Data API from Farcaster — 4 operation(s) for user data.
+- [Farcaster On Chain API](https://apis.io/apis/farcaster/farcaster-on-chain-api/) — The On Chain API from Farcaster, for on chain.
+- [Farcaster User Data API](https://apis.io/apis/farcaster/farcaster-user-data-api/) — The User Data API from Farcaster, for user data.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Farcaster Webhooks](https://apis.io/asyncapis/farcaster/farcaster-webhooks/)
 
 #### GraphQL (1)
 
@@ -121,11 +127,33 @@ Postman and Open Collection request collections.
 - [Farcaster Snapchain Hub HTTP Casts UserData API](https://apis.io/collections/farcaster/open-farcaster-userdata-api/)
 - [Farcaster Snapchain Hub HTTP Casts Verifications API](https://apis.io/collections/farcaster/open-farcaster-verifications-api/)
 
-#### Security (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Farcaster Casts Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-casts-api-phrasing-overlay/)
+- [Farcaster Events Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-events-api-phrasing-overlay/)
+- [Farcaster Info Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-info-api-phrasing-overlay/)
+- [Farcaster Links Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-links-api-phrasing-overlay/)
+- [Farcaster On Chain Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-on-chain-api-phrasing-overlay/)
+- [Farcaster Reactions Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-reactions-api-phrasing-overlay/)
+- [Farcaster Submit Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-submit-api-phrasing-overlay/)
+- [Farcaster User Data Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-user-data-api-phrasing-overlay/)
+- [Farcaster Verifications Api Phrasing Overlay](https://apis.io/overlays/farcaster/farcaster-verifications-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Farcaster API Rules](https://apis.io/rules/farcaster/farcaster-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Farcaster Authentication](https://apis.io/security/farcaster/farcaster-authentication/)
 - [Farcaster Domain Security](https://apis.io/security/farcaster/farcaster-domain-security/)
+- [Farcaster Vulnerability Disclosure](https://apis.io/security/farcaster/farcaster-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -151,22 +179,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.farcaster.xyz/)
 - [Documentation](https://docs.farcaster.xyz/)
+- [Getting started](https://miniapps.farcaster.xyz/docs/getting-started)
+- [API reference](https://docs.farcaster.xyz/reference)
+- [Sign up](https://farcaster.xyz/~/signup)
+- [Support](https://farcaster.xyz/~/support)
 - [Blog](https://farcaster.xyz/blog/)
+- [Security](https://farcaster.xyz/~/security)
+- [Terms of service](https://farcaster.xyz/~/terms)
+- [Privacy policy](https://farcaster.xyz/~/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 22.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.7 |
-| Contract quality | 50.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 56.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 16.6** — agent-aware
+**Agent readiness 18.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,8 +224,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/farcaster/](https://apis.io/providers/farcaster/).
 
