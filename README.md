@@ -87,8 +87,8 @@ Everything profiled for Farcaster is published on APIs.io rather than in this re
 - [Farcaster Reactions API](https://apis.io/apis/farcaster/farcaster-reactions-api/) — The Reactions API from Farcaster — 4 operation(s) for reactions.
 - [Farcaster Submit API](https://apis.io/apis/farcaster/farcaster-submit-api/) — The Submit API from Farcaster — 3 operation(s) for submit.
 - [Farcaster Verifications API](https://apis.io/apis/farcaster/farcaster-verifications-api/) — The Verifications API from Farcaster — 1 operation(s) for verifications.
-- [Farcaster On Chain API](https://apis.io/apis/farcaster/farcaster-on-chain-api/) — The On Chain API from Farcaster, for on chain.
-- [Farcaster User Data API](https://apis.io/apis/farcaster/farcaster-user-data-api/) — The User Data API from Farcaster, for user data.
+- [Farcaster On Chain API](https://apis.io/apis/farcaster/farcaster-on-chain-api/) — The On Chain API from Farcaster — 4 operation(s) for on chain.
+- [Farcaster User Data API](https://apis.io/apis/farcaster/farcaster-user-data-api/) — The User Data API from Farcaster — 4 operation(s) for user data.
 
 ### Published properties
 
